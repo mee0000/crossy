@@ -1,0 +1,33 @@
+:root {
+  /* 颜色 */
+  --color-bg: #f5f1ea;
+  --color-surface: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-secondary: #8a8a8a;
+  --color-border: #e8e4dc;
+  --color-accent: #2d6a4f; /* 墨绿，唯一强调色 */
+  --color-accent-soft: #e8f0ec; /* 墨绿的浅底，用于选中态背景 */
+
+  /* 字号（4 级） */
+  --font-xs: 12px;
+  --font-sm: 14px;
+  --font-md: 16px;
+  --font-lg: 20px;
+  --font-xl: 24px;
+
+  /* 字重 */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* 圆角（2 个） */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+
+  /* 间距（4 级） */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+}

@@ -1,0 +1,100 @@
+@import './styles/theme.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+html,
+body,
+#app {
+  min-height: 100svh;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+}
+
+input,
+textarea,
+select {
+  font-size: 16px;
+}
+
+.app-shell {
+  width: 100%;
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+  background: var(--color-bg);
+}
+
+/* 金额数字统一等宽 */
+.tabular-nums,
+.amount {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 卡片：白底、细边框、无阴影 */
+article,
+.app-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: none;
+}
+
+.shadow-sm,
+.shadow,
+.shadow-md,
+.shadow-lg,
+.shadow-xl,
+.shadow-2xl {
+  box-shadow: none;
+}
+
+/* 负数差价不用红色，改用次级文字色 */
+.amount-negative,
+[data-diff-sign='negative'] {
+  color: var(--color-text-secondary);
+}
+
+/* 强调色仅允许：勾选框选中态、FAB、正数预估差价 */
+input[type='checkbox'] {
+  accent-color: var(--color-accent);
+}
+
+button[aria-label='新增商品'] {
+  background: var(--color-accent);
+  box-shadow: 0 2px 8px rgba(45, 106, 79, 0.25);
+}
+
+article.item-row {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--color-border);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.today-list-card article.item-row:last-child {
+  border-bottom: 0;
+}
+
+.amount-diff-positive,
+[data-diff-sign='positive'] {
+  color: var(--color-accent);
+}
